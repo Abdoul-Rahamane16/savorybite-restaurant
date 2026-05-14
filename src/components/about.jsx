@@ -1,4 +1,4 @@
-import chef from "../assets/chef.jpg"
+import chef from "../assets/chef.webp"
 import { motion } from "framer-motion"
 
 function About() {
@@ -9,7 +9,7 @@ function About() {
 
                 {/* Image */}
                 <div className="flex-1">
-                    <img src={chef} alt="chef" className="rounded-3xl shadow-2xl"/>
+                    <img src={chef} alt="chef" loading="lazy" decoding="async" className="rounded-3xl shadow-2xl"/>
                 </div>
 
                 {/* Texte */}

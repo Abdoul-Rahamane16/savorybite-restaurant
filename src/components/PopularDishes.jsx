@@ -1,8 +1,8 @@
 import { motion } from "framer-motion"
 
-import burger from "../assets/burger.jpg"
+import burger from "../assets/burger.webp"
 import pizza from "../assets/pizza.jfif"
-import chicken from "../assets/poulet.jpg"
+import chicken from "../assets/poulet.webp"
 
 const dishes = [
   {
@@ -76,6 +76,8 @@ function PopularDishes() {
               <img
                 src={dish.image}
                 alt={dish.name}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-60 object-cover"
               />
 

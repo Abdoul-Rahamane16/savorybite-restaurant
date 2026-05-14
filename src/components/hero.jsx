@@ -1,4 +1,4 @@
-import food from "../assets/food.jpg"
+import food from "../assets/food.webp"
 import { motion } from "framer-motion"
 
 function Hero() {
@@ -38,6 +38,8 @@ function Hero() {
         <img
           src={food}
           alt="food"
+          loading="lazy"
+          decoding="async"
           className="w-[450px] md:w-[550px] rounded-3xl shadow-2xl"
         />
       </motion.div>
